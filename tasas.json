@@ -1,14 +1,14 @@
 {
-  "version": "2026-12-08",
-  "fechaActualizacion": "2026-12-08",
+  "version": "2026-12-09",
+  "fechaActualizacion": "2026-12-09",
   "periodo": {
     "anio": 2026,
     "mes": 12,
     "mesNombre": "Diciembre"
   },
   "utm": 72802,
-  "uf": 41495.04,
-  "ufFecha": "2026-12-08",
+  "uf": 41501.94,
+  "ufFecha": "2026-12-09",
   "ufPolitica": "valor_dia_actual",
   "topes": {
     "afpSaludUf": 90.0,
