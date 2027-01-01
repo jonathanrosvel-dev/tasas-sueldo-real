@@ -1,14 +1,14 @@
 {
-  "version": "2026-12-31",
-  "fechaActualizacion": "2026-12-31",
+  "version": "2027-01-01",
+  "fechaActualizacion": "2027-01-01",
   "periodo": {
-    "anio": 2026,
-    "mes": 12,
-    "mesNombre": "Diciembre"
+    "anio": 2027,
+    "mes": 1,
+    "mesNombre": "Enero"
   },
-  "utm": 72802,
-  "uf": 41678.5,
-  "ufFecha": "2026-12-31",
+  "utm": 73239,
+  "uf": 41686.55,
+  "ufFecha": "2027-01-01",
   "ufPolitica": "valor_dia_actual",
   "topes": {
     "afpSaludUf": 90.0,
@@ -119,9 +119,9 @@
     "cesantia": "manual_validado"
   },
   "fuentes": {
-    "utm": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm",
-    "uf": "https://www.sii.cl/valores_y_fechas/uf/uf2026.htm",
-    "impuestoUnico": "https://www.sii.cl/valores_y_fechas/impuesto_2da_categoria/impuesto2026.htm",
+    "utm": "https://www.sii.cl/valores_y_fechas/utm/utm2027.htm",
+    "uf": "https://www.sii.cl/valores_y_fechas/uf/uf2027.htm",
+    "impuestoUnico": "https://www.sii.cl/valores_y_fechas/impuesto_2da_categoria/impuesto2027.htm",
     "afp": "https://www.spensiones.cl/portal/institucional/594/w3-article-2810.html",
     "topes": "tasas/historico/manual/topes.json",
     "imm": "tasas/historico/manual/laboral.json",
